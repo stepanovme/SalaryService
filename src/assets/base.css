@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: light;
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #f8faff;
+  --line: #e3e9f4;
+  --line-strong: #d7dfec;
+  --text: #1f2a44;
+  --text-soft: #73819c;
+  --text-muted: #99a5bc;
+  --primary: #5b4ff7;
+  --primary-soft: #eef0ff;
+  --green: #3dbb7b;
+  --green-soft: #dbf8e8;
+  --red: #ff4d73;
+  --red-soft: #ffe7ee;
+  --orange: #e8a63c;
+  --orange-soft: #fff1d6;
+  --blue: #4e7cff;
+  --blue-soft: #e7efff;
+  --shadow: 0 1px 2px rgba(31, 42, 68, 0.04), 0 8px 24px rgba(31, 42, 68, 0.04);
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
